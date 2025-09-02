@@ -101,7 +101,8 @@ export function BankModal({ isOpen, onClose, onBankCreated }: BankModalProps) {
                 border: '1px solid var(--border-color)',
                 background: 'var(--input-bg)',
                 color: 'var(--text-color)',
-                fontSize: '16px'
+                fontSize: '16px',
+                boxSizing: 'border-box'
               }}
             />
           </div>

@@ -31,7 +31,7 @@ export function CardSummary(props: CardSummaryProps) {
           alignItems: "center",
           padding: "1rem",
           gap: "1rem",
-          backgroundColor: "#f5f5f5",
+          backgroundColor: "var(--card-bg)",
           borderRadius: "8px",
           boxShadow: "0 2px 4px rgba(0, 0, 0, 0.1)",
           height: "100%",

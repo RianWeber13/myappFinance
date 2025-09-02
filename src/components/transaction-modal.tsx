@@ -190,7 +190,8 @@ export function TransactionModal({ isOpen, onClose, onTransactionCreated }: Tran
                 border: '1px solid var(--border-color)',
                 background: 'var(--input-bg)',
                 color: 'var(--text-color)',
-                fontSize: '16px'
+                fontSize: '16px',
+                boxSizing: 'border-box'
               }}
             />
           </div>
@@ -209,7 +210,8 @@ export function TransactionModal({ isOpen, onClose, onTransactionCreated }: Tran
                 border: '1px solid var(--border-color)',
                 background: 'var(--input-bg)',
                 color: 'var(--text-color)',
-                fontSize: '16px'
+                fontSize: '16px',
+                boxSizing: 'border-box'
               }}
             />
           </div>
@@ -271,7 +273,8 @@ export function TransactionModal({ isOpen, onClose, onTransactionCreated }: Tran
                 border: '1px solid var(--border-color)',
                 background: 'var(--input-bg)',
                 color: 'var(--text-color)',
-                fontSize: '16px'
+                fontSize: '16px',
+                boxSizing: 'border-box'
               }}
             />
           </div>

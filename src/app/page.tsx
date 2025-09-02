@@ -1,9 +1,7 @@
-
 "use client"
 
 import { CardSummary } from "@/components/card-summary";
 import { Category } from "@/components/category";
-import { ChartAnalyze } from "@/components/chart-analyze";
 import { Header } from "@/components/header";
 import { TransactionTable } from "@/components/transacao/transacoes-tabela";
 import { TransactionModal } from "@/components/transaction-modal";
@@ -15,6 +13,16 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getTransactions } from "@/lib/api";
+import dynamic from 'next/dynamic';
+
+// Importação dinâmica do componente ChartAnalyze com SSR desativado
+const ChartAnalyze = dynamic(
+  () => import('@/components/chart-analyze').then(mod => mod.ChartAnalyze),
+  { 
+    ssr: false,
+    loading: () => <div style={{width: "100%", height: "350px", display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)'}}>Carregando análise...</div>
+  }
+);
 
 interface Transaction {
   id: string;
