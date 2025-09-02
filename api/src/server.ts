@@ -10,7 +10,6 @@ app.register(cors, {
   origin: '*', 
 });
 
-// rotas principais
 app.register(appRoutes);
 
 const start = async () => {

@@ -7,7 +7,7 @@ import {
 } from 'recharts';
 import { getTransactions } from '@/lib/api';
 
-// As interfaces permanecem as mesmas
+
 interface Transaction {
   id: string;
   description: string;
@@ -127,7 +127,6 @@ export function ChartAnalyze() {
     <div style={{ display: "flex", flexDirection: "column", gap: "1rem", width: "100%", backgroundColor: "var(--card-bg)", borderRadius: "12px", padding: "20px", border: "1px solid var(--border-color)" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "1rem" }}>
         <h3 style={{ color: "var(--text-color)", margin: 0 }}>Análise de Gastos</h3>
-        {/* Botões de seleção de gráfico */}
         <div style={{ display: "flex", gap: "8px" }}>
             <button onClick={() => setChartType('bar')} style={{ padding: "8px 12px", borderRadius: "6px", border: "1px solid var(--border-color)", background: chartType === 'bar' ? "var(--primary-color)" : "transparent", color: chartType === 'bar' ? "white" : "var(--text-color)", cursor: "pointer", fontSize: "12px" }}>Barras</button>
             <button onClick={() => setChartType('pie')} style={{ padding: "8px 12px", borderRadius: "6px", border: "1px solid var(--border-color)", background: chartType === 'pie' ? "var(--primary-color)" : "transparent", color: chartType === 'pie' ? "white" : "var(--text-color)", cursor: "pointer", fontSize: "12px" }}>Pizza</button>

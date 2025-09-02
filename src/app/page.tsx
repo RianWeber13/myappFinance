@@ -15,7 +15,7 @@ import { useEffect, useState } from "react";
 import { getTransactions } from "@/lib/api";
 import dynamic from 'next/dynamic';
 
-// Importação dinâmica do componente ChartAnalyze com SSR desativado
+
 const ChartAnalyze = dynamic(
   () => import('@/components/chart-analyze').then(mod => mod.ChartAnalyze),
   { 
@@ -112,11 +112,11 @@ export default function Home() {
   };
 
   const handleBankCreated = () => {
-    // Recarregar dados se necessário
+
   };
 
   const handleCategoryCreated = () => {
-    // Recarregar dados se necessário
+ 
   };
 
   const cards = [

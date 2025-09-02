@@ -67,8 +67,8 @@ export function Category(props: CategoryProps) {
                   <span style={{
                     fontWeight: 'bold', 
                     color: 'var(--text-color)',
-                    width: '100px', // Adicionado para alinhar o valor
-                    textAlign: 'right' // Adicionado para alinhar o valor
+                    width: '100px', 
+                    textAlign: 'right' 
                   }}>
                     {cat.amount.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
                   </span>
