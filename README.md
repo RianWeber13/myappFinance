@@ -163,15 +163,4 @@ http://localhost:3000
 - **Tabelas**: Listagem de dados
 - **Gráficos**: Visualização de dados
 
-## 🚀 Próximas Funcionalidades
 
-- [ ] Exportação de relatórios
-- [ ] Metas financeiras
-- [ ] Lembretes de pagamentos
-- [ ] Sincronização com bancos
-- [ ] Múltiplas moedas
-- [ ] Backup automático
-
-## 📝 Licença
-
-Este projeto está sob a licença MIT.
